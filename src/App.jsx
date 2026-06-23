@@ -1,5 +1,7 @@
-import KohinoorRestaurant from "./KohinoorRestaurant";
+import ElevenSpices from "./ElevenSpices";
 
-export default function App() {
-  return <KohinoorRestaurant />;
+function App() {
+  return <ElevenSpices />;
 }
+
+export default App;
